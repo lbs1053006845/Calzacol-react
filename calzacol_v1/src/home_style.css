@@ -1,0 +1,267 @@
+*{
+    font-family: sans-serif;
+}
+
+body{
+    background-color: #ddd;
+}
+
+h1{
+    text-align: center;
+    color: #113f67;
+    font-weight: bold;
+}
+
+.nav {
+    background-color: #113f67;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.nav__item{
+    background-color: transparent;
+    padding: 15px;
+    border-radius: 25px;
+    text-align: center;
+    cursor: pointer;
+    
+}
+
+.nav__link{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.nav__link:hover{
+    background-color: #aaddff;
+    color: black;
+}
+
+.nav__link--active {
+    background-color: #aaddff;
+    color: black;
+}
+
+.nav_logo img{
+    background-color: transparent;
+    mix-blend-mode: multiply;
+    height: 60px;
+    width: 60px;
+    object-fit: contain;
+    margin-right: 30px;
+}
+
+.nav_center{
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex: 1;
+}
+
+.nav_left{
+    display: flex;
+    gap: 1rem;
+}
+
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: #4af;
+    min-width: 150px;
+    box-shadow: 0px 8px 16px rbga(0,0,0,0,5);
+    z-index: 1000;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.dropdown-content a{
+    color: black;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover{
+    background-color: #ddd;
+    border-radius: 10px;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+h2{
+    text-align: center;
+}
+
+.carrusel-contenedor{
+    overflow: hidden;
+    width: 100%;
+    margin-top: 20px;
+    position: relative;
+}
+
+.carrusel{
+    display: flex;
+    animation: deslizar 20s linear infinite;
+    padding: 0;
+    margin: 0;
+}
+
+.carrusel_item{
+    list-style: none;
+    flex: 0 0 auto;
+    width: 300px;
+    margin: 0 10px;
+    text-align: center;
+}
+
+.carrusel_item img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+@keyframes deslizar{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+.contacto_flotante{
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+}
+
+.contacto_flotante img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.derechos_autor{
+    text-align: center;
+}
+
+footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer a{
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+h3{
+    padding: 5px 0 10px 0;
+    font-weight: bold;
+    font-size: 2rem ;
+}
+
+label{
+    margin: 5px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0px;
+}
+
+input, textarea{
+    background-color: #ddd;
+    margin: 8px;
+    margin-top: 5px;
+    height: 20px;
+    border-radius: 5px;
+    min-width: 90%;
+}
+
+textarea{
+    min-width: 90%;
+    resize: vertical;
+    min-height: 30px;
+    max-height: 70px;
+}
+
+.enviar{
+    min-width: 80px;
+    height: 35px;
+}
+
+.enviar:hover{
+    cursor: pointer;
+    background-color: #113f67;
+}
+
+.modal{
+    background-color: rgba(90, 90, 90, 0.8);
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal form{
+    background-color: #fff;
+    position: relative;
+    padding: 20px;
+    border-radius: 5px;
+    width: 300px;
+    max-width: 90%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.close-btn{
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    float: right;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.close-btn:hover{
+    background-color: red;
+}
+
+.link-button{
+    background-color: #ddd;
+    border-radius: 5px;
+    margin-left: 10px;
+    padding: 3px 5px;
+}
+
+.link-button:hover{
+    cursor: pointer;
+}
+
+
